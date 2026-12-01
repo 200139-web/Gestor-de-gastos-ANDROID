@@ -1,0 +1,20 @@
+// Dónde Gradle busca las herramientas y las librerías
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // MPAndroidChart (las gráficas) se descarga desde JitPack
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "Gestor de Gastos"
+include ':app'
